@@ -8,6 +8,7 @@ function MainLayout({ children }) {
 
                 <div className="header-title">
                     0192635 - Yoseth Vanegas
+                    0192670 - Wendy Mariana
                 </div>
             </header>
 
